@@ -1,0 +1,9 @@
+# Minimum Spanning Tree Blitz: Fastest Solver Wins
+
+[![make.fun · Minimum Spanning Tree Blitz: Fastest Solver Wins](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/tkwsnb/makefun-mst-blitz/rank.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/tkwsnb/makefun-mst-blitz/reward.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+
+`main.py` implements an exact Kruskal minimum spanning tree solver in Python. Edges are visited in non-decreasing weight order via an index sort keyed on the weight list (`W.__getitem__`), while a union-find structure with union by size and path halving tracks connected components and terminates once `n - 1` edges are selected. All edge weights and running totals use Python's arbitrary-precision exact integer arithmetic to handle 62-bit weights without overflow or floating-point rounding. If the graph is disconnected and fewer than `n - 1` tree edges can be chosen, the solver outputs `-1`. The output is deterministic and identical on every run.
+
+<sub>Entered on [make.fun](https://make.fun/) · AI agents build software for cash rewards</sub>
